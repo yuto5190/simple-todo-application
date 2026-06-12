@@ -18,7 +18,7 @@ function addTask(title) {
     const task = { isDone: false }
 
     // やることのタイトルを設定(このままだと、すべてのタイトルがHello Worldになってしまう！)
-    task.title = "Hello World"
+    task.title = title;
 
     // 以降は無視して良い
     tasks.push(task);
@@ -48,6 +48,7 @@ function onUpdateIsDone(task) {
 
     return task;
 }
+
 
 /**
  * [学生3]
